@@ -5,9 +5,9 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 
-# Node / frontend
+# Node / client
 node_modules/
-frontend/dist/
+client/dist/
 
 # Secrets and local configuration
 .env
